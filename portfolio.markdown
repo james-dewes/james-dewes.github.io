@@ -84,7 +84,7 @@ A selection of architecture and engineering case studies illustrating novel solu
     <div class="project-content">
       AI assisted development of a responsive shed insulation calculator to plan and compare different solutions to shed insulation. Generates a 3D rendering of shed parameters and layering using three.js, provides downloadable plans and cut lists. Stores data only in the browser and links, allowing sharing and bookmarking of designs.
     </div>
-    <a href="https://https://shedinsulationcalculator.com/" class="project-link">Visit Platform -></a>
+    <a href="https://shedinsulationcalculator.com/" class="project-link">Visit Platform -></a>
   </div>
 
   <div class="project-card">
