@@ -5,10 +5,10 @@ permalink: /portfolio/
 ---
 
 <p class="page-content" style="margin-bottom: 32px; color: var(--text-muted);">
-A selection of architecture and engineering case studies illustrating performant solutions constructed for demanding, compliance-heavy, and extreme-scale environments.
+A selection of architecture and engineering case studies illustrating novel solutions and problem solving across multiple disciplines and applications.
 </p>
 
-## Mission Critical & Aerospace Engineering
+## Space Apps Challenge
 
 <div class="portfolio-grid">
 
@@ -61,7 +61,7 @@ A selection of architecture and engineering case studies illustrating performant
 <div class="portfolio-grid">
 
   <div class="project-card">
-    <h3>Data Architecture Portfolio (This Site)</h3>
+    <h3>Portfolio (This Site)</h3>
     <div class="project-meta">Static Site Generation • CI/CD</div>
     <div class="project-content">
       Engineered a statically generated, Markdown-based portfolio using Jekyll and Liquid templating. Features an automated Gulp-based SCSS build pipeline, native dark mode support, and continuous deployment via GitHub Pages to ensure fast load times and zero hosting costs.
@@ -76,6 +76,15 @@ A selection of architecture and engineering case studies illustrating performant
       Architected a performant and responsive storefront for artisanal woodworking using Next.js and Tailwind CSS. Integrated Netlify Core Primitives to optimize image-heavy rendering and ensure rapid content delivery for custom hand-crafted products.
     </div>
     <a href="https://saltwoodcrafts.netlify.app" class="project-link">View Platform -></a>
+  </div>
+
+    <div class="project-card">
+    <h3>Shed insulation calculator PLatform</h3>
+    <div class="project-meta">Web Platform Architecture</div>
+    <div class="project-content">
+      AI assisted development of a responsive shed insulation calculator to plan and compare different solutions to shed insulation. Generates a 3D rendering of shed parameters and layering using three.js, provides downloadable plans and cut lists. Stores data only in the browser and links, allowing sharing and bookmarking of designs.
+    </div>
+    <a href="https://https://shedinsulationcalculator.com/" class="project-link">Visit Platform -></a>
   </div>
 
   <div class="project-card">
